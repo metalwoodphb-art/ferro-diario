@@ -1,0 +1,38 @@
+FERRO — diário pessoal de musculação
+
+INSTALAR NO IPHONE SEM APP STORE
+1. Publique todos os arquivos desta pasta em hospedagem HTTPS.
+2. Abra o endereço no Safari do iPhone.
+3. Toque em Compartilhar → Adicionar à Tela de Início → Adicionar.
+4. Abra o ícone criado. Depois do primeiro acesso, a interface pode carregar offline.
+
+O app é uma PWA, não um aplicativo nativo distribuído pela App Store. A instalação e o funcionamento dependem de um endereço HTTPS publicado.
+
+ARMAZENAMENTO E BACKUP
+- Os dados estruturados e as mídias ficam localmente no IndexedDB do navegador, sem conta e sem sincronização automática.
+- O app solicita ao navegador armazenamento persistente quando disponível. O Safari ainda pode remover dados do site se o usuário limpar os dados ou se o sistema precisar liberar espaço; mantenha backups.
+- Em Calendário ou Evolução, exporte um backup JSON integral, incluindo fotos/GIFs, e use Restaurar JSON para recuperar ou levar os dados a outro aparelho.
+- CSV exporta sessões e séries para planilha, sem imagens.
+- Mídias têm limite de 8 MB por arquivo; fotos não animadas são redimensionadas. A biblioteca guarda cada mídia uma vez e as sessões mantêm a referência original.
+- O app tenta migrar automaticamente os dados da versão anterior que estejam no mesmo navegador.
+
+RECURSOS IMPLEMENTADOS
+- Divisões de treino editáveis, duplicáveis, com dias e ordem dos exercícios.
+- Cadastro de exercícios em etapas, sugestões de equipamento, modalidade unilateral/bilateral, fotos/GIFs/vídeos e observações.
+- Sugestão local de músculos principais, secundários e estabilizadores; revisão manual é opcional.
+- Séries de aquecimento, preparatórias ou válidas; repetições, kg, RIR opcional, notas e cronômetro de descanso configurável com alerta sonoro. Não há RPE.
+- Validação de 1–100 repetições e 0–500 kg, com confirmação adicional acima de 250 kg.
+- Histórico fotográfico por sessão, calendário mensal clicável e consulta de exercícios por dia.
+- Relatório mensal completo após o fechamento do mês, com diretas, indiretas brutas, equivalentes ponderados, comparação com o mês anterior, semanas e sessões.
+- Tema escuro/claro, backup JSON e CSV.
+
+LIMITES DA ANÁLISE MUSCULAR
+- O cronômetro toca três notas ao terminar quando a página está ativa e o áudio do aparelho está habilitado. No iOS, inicie o cronômetro com o botão na tela para liberar o áudio.
+- A classificação automática usa um catálogo e regras locais para exercícios conhecidos. Ela não é uma IA generativa conectada a um serviço externo. Exercícios ambíguos ou desconhecidos são sinalizados para revisão; a execução real pode mudar a ênfase muscular.
+- A leitura de progressão descreve registros de carga, repetições e RIR. Não avalia técnica, dor, saúde ou recuperação e não substitui um profissional de Educação Física.
+- Não existe sincronização em nuvem nem login nesta versão.
+
+Para testar em computador, abra index.html. O service worker e a instalação PWA exigem HTTP/HTTPS; abrir por file:// não habilita esses recursos.
+
+
+
